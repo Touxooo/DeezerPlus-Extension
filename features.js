@@ -30,6 +30,16 @@ const DP_FEATURES = [
     marker: 'sidebar-explorer'
   },
   {
+    id: 'hide-top-titres-artiste',
+    type: 'hide',
+    label: 'Masquer "Top titres" (artiste)',
+    description: 'Cache la section des titres les plus écoutés sur la page d\'un artiste, pour éviter de se faire influencer par la popularité.',
+    group: 'main',
+    default: true,
+    match: { type: 'heading-prefix', value: 'top titres' },
+    marker: 'top-titres-artiste'
+  },
+  {
     id: 'redirect-home',
     type: 'redirect',
     label: 'Rediriger l\'accueil',

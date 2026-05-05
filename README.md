@@ -14,6 +14,7 @@ Inspiré de [IGPlus](https://chromewebstore.google.com/) pour Instagram.
 
 - **Masquer "Mixes inspirés par"** — la section de mixes algorithmiques sur l'accueil
 - **Masquer "Accueil" / "Explorer" (sidebar)** — les boutons de navigation orientés découverte
+- **Masquer "Top titres" (artiste)** — la liste des titres les plus écoutés sur la page d'un artiste, pour ne pas se faire influencer par la popularité
 - **Rediriger l'accueil** — quand vous arrivez sur la home, redirection automatique vers une URL choisie (favoris, playlists, etc.)
 
 Toutes les fonctionnalités s'activent/désactivent via la popup, à la IGPlus.

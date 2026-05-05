@@ -9,3 +9,7 @@ html.dp-hide-sidebar-accueil [data-dp="sidebar-accueil"] {
 html.dp-hide-sidebar-explorer [data-dp="sidebar-explorer"] {
   display: none !important;
 }
+
+html.dp-hide-top-titres-artiste [data-dp="top-titres-artiste"] {
+  display: none !important;
+}

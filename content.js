@@ -1,6 +1,6 @@
 (() => {
   const FEATURES = window.DP_FEATURES;
-  const SECTION_SELECTOR = 'section.channel-section, [data-testid="section-renderer"]';
+  const SECTION_SELECTOR = 'section.channel-section, [data-testid="section-renderer"], .top-cell';
   const HOME_PATH_RE = /^\/(?:[a-z]{2}(?:-[a-z]{2})?\/?)?$/i;
 
   for (const feature of FEATURES) {
