@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node (in case of future build tooling)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Build / packaging artifacts
+dist/
+build/
+*.zip
+*.crx
+*.pem
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log

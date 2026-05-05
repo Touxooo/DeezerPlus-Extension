@@ -1,0 +1,11 @@
+html.dp-hide-mixes-inspires-par [data-dp="mixes-inspires-par"] {
+  display: none !important;
+}
+
+html.dp-hide-sidebar-accueil [data-dp="sidebar-accueil"] {
+  display: none !important;
+}
+
+html.dp-hide-sidebar-explorer [data-dp="sidebar-explorer"] {
+  display: none !important;
+}

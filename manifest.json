@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "DeezerPlus",
+  "version": "0.1.0",
+  "description": "Masquez les sections de recommandations sur Deezer pour reprendre le contrôle de votre écoute.",
+  "permissions": ["storage"],
+  "host_permissions": ["*://*.deezer.com/*"],
+  "action": {
+    "default_title": "Deezer No Suggest",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.deezer.com/*"],
+      "js": ["features.js", "content.js"],
+      "css": ["content.css"],
+      "run_at": "document_start"
+    }
+  ]
+}
