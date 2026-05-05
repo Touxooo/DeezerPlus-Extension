@@ -40,6 +40,16 @@ const DP_FEATURES = [
     marker: 'top-titres-artiste'
   },
   {
+    id: 'hide-artistes-similaires-artiste',
+    type: 'hide',
+    label: 'Masquer "Artistes similaires" (artiste)',
+    description: 'Cache la section des artistes similaires sur la page d\'un artiste, pour éviter les recommandations algorithmiques.',
+    group: 'main',
+    default: true,
+    match: { type: 'heading-prefix', value: 'artistes similaires' },
+    marker: 'artistes-similaires-artiste'
+  },
+  {
     id: 'redirect-home',
     type: 'redirect',
     label: 'Rediriger l\'accueil',

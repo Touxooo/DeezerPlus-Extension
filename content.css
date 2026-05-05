@@ -13,3 +13,7 @@ html.dp-hide-sidebar-explorer [data-dp="sidebar-explorer"] {
 html.dp-hide-top-titres-artiste [data-dp="top-titres-artiste"] {
   display: none !important;
 }
+
+html.dp-hide-artistes-similaires-artiste [data-dp="artistes-similaires-artiste"] {
+  display: none !important;
+}
